@@ -1,3 +1,5 @@
+> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/dr_libs) 中作为 `dr_libs` feature 统一维护（`import mcpplibs.mwrap.dr_libs;`）。本仓库和已发布的包保持原样，不再发布新版本。
+
 # dr_libs
 
 > 以 C++23 模块使用 dr_wav、dr_flac 与 dr_mp3——WAV/AIFF、FLAC、MP3 解码与 WAV 写入。
