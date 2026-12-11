@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/dr_libs) as the `dr_libs` feature (`import mcpplibs.mwrap.dr_libs;`). This repository and its published packages stay as they are and get no new releases.
+
 # dr_libs
 
 > dr_wav, dr_flac and dr_mp3 — WAV/AIFF, FLAC and MP3 decoding and WAV writing — through C++23 modules.
