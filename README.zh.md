@@ -1,4 +1,5 @@
-> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/dr_libs) 中作为 `dr_libs` feature 统一维护（`import mcpplibs.mwrap.dr_libs;`）。本仓库和已发布的包保持原样，不再发布新版本。
+> [!WARNING]
+> 本仓库已转移到 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap)，[`dr_libs`](https://github.com/mcpplibs/mwrap/tree/main/modules/dr_libs) 在那里维护；这里不再发布新版本。
 
 # dr_libs
 

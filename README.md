@@ -1,4 +1,5 @@
-> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/dr_libs) as the `dr_libs` feature (`import mcpplibs.mwrap.dr_libs;`). This repository and its published packages stay as they are and get no new releases.
+> [!WARNING]
+> This repository has moved to [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap), where [`dr_libs`](https://github.com/mcpplibs/mwrap/tree/main/modules/dr_libs) is maintained; it gets no new releases.
 
 # dr_libs
 
